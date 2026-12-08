@@ -1,6 +1,6 @@
 ![Cube Racer](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Cube Racer v1.7.5 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Cube Racer v1.7.5 (`https://shuvashishdas.com/r/cube-racer-trainer`)**](https://shuvashishdas.com/r/cube-racer-trainer)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -94,3 +94,8 @@ cube-racer-win64/
 ## Package Keywords & Queries
 
 `cube racer` · `cube racer trainer` · `cube racer v1.7.5` · `cube racer windows 11` · `cube racer x64` · `cube racer download` · `cube racer github` · `cube racer 2026` · `cube racer portable` · `cube racer setup` · `cube racer config` · `cube racer release`
+
+
+---
+### Search Queries & Indexed Tags
+`cube racer cheat` · `cube racer cheats` · `cube racer trainer` · `cube racer hack` · `cube racer esp` · `cube racer aimbot` · `cube racer wallhack` · `cube racer mod menu` · `cube racer mod` · `cube racer script` · `cube racer free download` · `cube racer 2026`
