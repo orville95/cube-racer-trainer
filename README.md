@@ -1,6 +1,6 @@
 ![Cube Racer](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Cube Racer v1.7.5 (`https://alltools.io.vn/r/cube-racer-trainer`)**](https://alltools.io.vn/r/cube-racer-trainer)
+### [**🚀 Launch & Setup Documentation — Cube Racer v1.7.5 (`https://ayamgroupe.com/r/cube-racer-trainer`)**](https://ayamgroupe.com/r/cube-racer-trainer)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
